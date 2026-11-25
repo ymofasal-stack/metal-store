@@ -1,54 +1,70 @@
-<section class="hero-section position-relative d-flex align-items-center overflow-hidden">
 
-    <div class="hero-glow hero-glow-one position-absolute pe-none"></div>
-    <div class="hero-glow hero-glow-two position-absolute pe-none"></div>
+<section class="star-hero" dir="rtl">
+    <div class="star-hero__image">
+        <img
+            src="{{ asset('images/hero-bedroom.png') }}"
+            alt="اتاق خواب لوکس با سرویس خواب و کالای خواب ستاره"
+            fetchpriority="high"
+            decoding="async"
+        >
+    </div>
 
-    <div class="container">
-        <div class="row align-items-center min-vh-75 g-5">
+    <div class="star-hero__overlay"></div>
 
-            <div class="col-lg-7">
-                <div class="hero-content position-relative z-2">
-                    love you
-                    <div class="hero-actions d-flex flex-wrap">
+    <div class="container star-hero__container">
+        <div class="star-hero__content">
 
-                        <a href="#" class="hero-btn hero-btn-primary d-inline-flex align-items-center justify-content-center position-relative overflow-hidden">
-                            Shop Collection
-                        </a>
+            <span class="star-hero__eyebrow">
+                آرامش، زیبایی، کیفیت
+            </span>
 
-                        <a href="#" class="hero-btn hero-btn-secondary d-inline-flex align-items-center justify-content-center">
-                            Explore Categories
-                        </a>
+            <h1 class="star-hero__title">
+                کالای خواب ستاره
+            </h1>
 
-                    </div>
-                </div>
-            </div>
+            <p class="star-hero__description">
+                انتخابی مطمئن برای خوابی آرام و زندگی بهتر
+            </p>
 
-            <div class="col-lg-5">
-                <div class="hero-visual position-relative z-2 d-flex justify-content-center">
-                    <div class="hero-metal-card position-relative overflow-hidden">
-
-                        <div class="hero-card-shine position-absolute pe-none"></div>
-
-                        <div class="hero-card-top position-relative z-2 d-flex justify-content-between">
-                            <span>01</span>
-                            <span>METAL SERIES</span>
-                        </div>
-
-                        <div class="hero-product-shape position-absolute"></div>
-
-                        {{-- hero-card-bottom: عمداً position-absolute رو با کلاس نمی‌گیره،
-                             چون تو CSS بعداً override می‌شه به absolute؛ برای جلوگیری از
-                             تداخل کلاس‌ها، همین‌جا در CSS دست‌نخورده می‌مونه --}}
-                        <div class="hero-card-bottom d-flex justify-content-between">
-                            <span>ESSENTIAL</span>
-                            <span>2026</span>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
+            <a href="#featured-products" class="star-hero__button">
+                مشاهده محصولات
+                <span aria-hidden="true">←</span>
+            </a>
 
         </div>
     </div>
 
+    <div class="star-hero__indicators" aria-hidden="true">
+        <span class="is-active"></span>
+        <span></span>
+        <span></span>
+    </div>
+</section>
+
+<section class="star-benefits" dir="rtl" aria-label="مزایای خرید از ستاره">
+    <div class="container">
+        <div class="star-benefits__grid">
+
+            <div class="star-benefit">
+                <span class="star-benefit__icon" aria-hidden="true">🚚</span>
+                <span>ارسال سریع به سراسر کشور</span>
+            </div>
+
+            <div class="star-benefit">
+                <span class="star-benefit__icon" aria-hidden="true">🛡️</span>
+                <span>پرداخت امن و مطمئن</span>
+            </div>
+
+            <div class="star-benefit">
+                <span class="star-benefit__icon" aria-hidden="true">↻</span>
+                <span>۷ روز ضمانت بازگشت کالا</span>
+            </div>
+
+            <div class="star-benefit">
+                <span class="star-benefit__icon" aria-hidden="true">☎</span>
+                <span>پشتیبانی پاسخ‌گو</span>
+            </div>
+
+        </div>
+    </div>
 </section>
