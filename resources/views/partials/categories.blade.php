@@ -6,26 +6,26 @@
 
             <div>
                 <span class="section-eyebrow">
-                    EXPLORE
+                    دسته‌بندی محصولات
                 </span>
 
                 <h2 class="section-title">
-                    Shop by Category
+                    خرید بر اساس دسته‌بندی
                 </h2>
             </div>
 
             <a href="#" class="section-link">
-                View all
+                مشاهده همه
             </a>
 
         </div>
 
-
         <div class="row g-4">
 
-            <div class="col-12 col-sm-6 col-lg-3">
+            <div class="col-12 col-md-6 col-lg-4">
 
-                <a href="#" class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
+                <a href="#"
+                   class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
 
                     <div class="category-shine position-absolute pe-none"></div>
 
@@ -36,27 +36,27 @@
                     <div class="category-content position-relative z-2 mt-auto">
 
                         <span class="category-title">
-                            Watches
+                            کالای خواب
                         </span>
 
                         <span class="category-description">
-                            Precision & time
+                            آرامش و کیفیت برای خوابی بهتر
                         </span>
 
                     </div>
 
                     <span class="category-arrow position-absolute d-flex align-items-center justify-content-center">
-                        →
+                        ←
                     </span>
 
                 </a>
 
             </div>
 
+            <div class="col-12 col-md-6 col-lg-4">
 
-            <div class="col-12 col-sm-6 col-lg-3">
-
-                <a href="#" class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
+                <a href="#"
+                   class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
 
                     <div class="category-shine position-absolute pe-none"></div>
 
@@ -67,27 +67,27 @@
                     <div class="category-content position-relative z-2 mt-auto">
 
                         <span class="category-title">
-                            Accessories
+                            فرش و موکت
                         </span>
 
                         <span class="category-description">
-                            Details that matter
+                            زیبایی و گرما برای فضای خانه
                         </span>
 
                     </div>
 
                     <span class="category-arrow position-absolute d-flex align-items-center justify-content-center">
-                        →
+                        ←
                     </span>
 
                 </a>
 
             </div>
 
+            <div class="col-12 col-md-6 col-lg-4">
 
-            <div class="col-12 col-sm-6 col-lg-3">
-
-                <a href="#" class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
+                <a href="#"
+                   class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
 
                     <div class="category-shine position-absolute pe-none"></div>
 
@@ -98,48 +98,17 @@
                     <div class="category-content position-relative z-2 mt-auto">
 
                         <span class="category-title">
-                            Footwear
+                            مبلمان و سرویس خواب
                         </span>
 
                         <span class="category-description">
-                            Built to move
+                            انتخابی برای خانه‌ای دلنشین
                         </span>
 
                     </div>
 
                     <span class="category-arrow position-absolute d-flex align-items-center justify-content-center">
-                        →
-                    </span>
-
-                </a>
-
-            </div>
-
-
-            <div class="col-12 col-sm-6 col-lg-3">
-
-                <a href="#" class="category-card position-relative d-flex flex-column overflow-hidden text-decoration-none">
-
-                    <div class="category-shine position-absolute pe-none"></div>
-
-                    <div class="category-number position-relative z-2">
-                        04
-                    </div>
-
-                    <div class="category-content position-relative z-2 mt-auto">
-
-                        <span class="category-title">
-                            Lifestyle
-                        </span>
-
-                        <span class="category-description">
-                            Everyday essentials
-                        </span>
-
-                    </div>
-
-                    <span class="category-arrow position-absolute d-flex align-items-center justify-content-center">
-                        →
+                        ←
                     </span>
 
                 </a>
