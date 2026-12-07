@@ -1,114 +1,103 @@
-<footer class="site-footer">
+
+<footer class="site-footer" dir="rtl">
 
     <div class="container">
 
         <div class="row g-5 footer-top">
 
-            <div class="col-12 col-lg-5">
+            {{-- Brand Introduction --}}
+            <div class="col-12 col-lg-4">
 
-                <a href="/" class="footer-logo d-flex align-items-center gap-2">
+                <a href="{{ route('home') }}" class="footer-logo">
 
-                    <span class="brand-mark">
-                        M
-                    </span>
+                    <span class="brand-mark" aria-hidden="true">✦</span>
 
                     <span class="brand-text">
-                        METAL
+                        <strong>ستاره</strong>
+                        <small>کالای خواب</small>
                     </span>
 
                 </a>
 
-                <p class="footer-tagline mt-3 mb-4">
-                    Refined products, metallic details and a darker
-                    aesthetic designed for people who want something
-                    different.
+                <p class="footer-tagline">
+                    در کالای خواب ستاره، تلاش می‌کنیم با ارائه محصولاتی
+                    باکیفیت و متنوع، آرامش و زیبایی را به فضای خانه شما بیاوریم.
                 </p>
 
-                <div class="d-flex gap-2">
-
-                    <a href="#" class="footer-social-icon" aria-label="Instagram">
-                        IG
-                    </a>
-
-                    <a href="#" class="footer-social-icon" aria-label="Twitter">
-                        TW
-                    </a>
-
-                    <a href="#" class="footer-social-icon" aria-label="Telegram">
-                        TG
-                    </a>
-
-                </div>
-
             </div>
 
 
+            {{-- Product Categories --}}
             <div class="col-6 col-lg-2">
 
-                <span class="footer-links-title d-block mb-3">
-                    Shop
-                </span>
+                <h3 class="footer-links-title">
+                    دسته‌بندی محصولات
+                </h3>
 
-                <a href="#" class="footer-link d-block mb-2">Watches</a>
-                <a href="#" class="footer-link d-block mb-2">Accessories</a>
-                <a href="#" class="footer-link d-block mb-2">Footwear</a>
-                <a href="#" class="footer-link d-block mb-2">Lifestyle</a>
+                <a href="#categories" class="footer-link">
+                    فرش و موکت
+                </a>
 
-            </div>
+                <a href="#categories" class="footer-link">
+                    مبلمان و سرویس خواب
+                </a>
 
-
-            <div class="col-6 col-lg-2">
-
-                <span class="footer-links-title d-block mb-3">
-                    Company
-                </span>
-
-                <a href="#" class="footer-link d-block mb-2">About</a>
-                <a href="#" class="footer-link d-block mb-2">Contact</a>
-                <a href="#" class="footer-link d-block mb-2">Careers</a>
+                <a href="#categories" class="footer-link">
+                    کالای خواب
+                </a>
 
             </div>
 
 
+            {{-- Customer Guide --}}
+            <div class="col-6 col-lg-3">
+
+                <h3 class="footer-links-title">
+                    راهنمای مشتریان
+                </h3>
+
+                <a href="#about" class="footer-link">
+                    درباره ما
+                </a>
+
+                <a href="#contact" class="footer-link">
+                    تماس با ما
+                </a>
+
+                <a href="#" class="footer-link">
+                    پرسش‌های متداول
+                </a>
+
+                <a href="#" class="footer-link">
+                    قوانین و شرایط خرید
+                </a>
+
+            </div>
+
+
+            {{-- Contact --}}
             <div class="col-12 col-lg-3">
 
-                <span class="footer-links-title d-block mb-3">
-                    Newsletter
-                </span>
+                <h3 class="footer-links-title">
+                    ارتباط با ما
+                </h3>
 
-                <p class="footer-newsletter-text mb-3">
-                    Get updates on new drops and offers.
+                <p class="footer-contact-placeholder">
+                    اطلاعات تماس فروشگاه به‌زودی در این بخش قرار می‌گیرد.
                 </p>
-
-                <div class="d-flex gap-2">
-
-                    <input
-                        type="email"
-                        class="form-control footer-newsletter-input"
-                        placeholder="Your email"
-                    >
-
-                    <button class="btn footer-newsletter-btn" type="button">
-                        Join
-                    </button>
-
-                </div>
 
             </div>
 
         </div>
 
 
-        <div class="d-flex align-items-center justify-content-between footer-bottom mt-5 pt-4">
+        {{-- Footer Bottom --}}
+        <div class="footer-bottom mt-5 pt-4">
 
             <span class="footer-copyright">
-                &copy; {{ date('Y') }} Metal Store. All rights reserved.
+                © {{ date('Y') }} کالای خواب ستاره
+                | تمامی حقوق محفوظ است.
             </span>
-
-            <div class="d-flex gap-4">
-                <a href="#" class="footer-link">Privacy</a>
-                <a href="#" class="footer-link">Terms</a>
-            </div>
 
         </div>
 

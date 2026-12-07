@@ -59,7 +59,7 @@
         </nav>
     </div>
 
-    <div class="star-category-bar">
+    <div class="star-category-bar ">
         <div class="container">
             <nav class="star-category-nav" aria-label="دسته‌بندی محصولات">
                 <a href="#categories">فرش و موکت</a>

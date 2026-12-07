@@ -1,5 +1,3 @@
-
-
 :root {
     --bg-main: #faf8f4;
     --bg-surface: #ffffff;
@@ -17,7 +15,7 @@
     --shadow-deep: 0 12px 35px rgba(65, 45, 28, 0.08);
     --transition: 0.3s ease;
 
-    --font-main: 'Vazirmatn', sans-serif;
+    --font-main: "Vazirmatn", sans-serif;
 }
 
 html {
@@ -29,14 +27,16 @@ html {
 ======================================== */
 
 @font-face {
-    font-family: 'Vazirmatn';
-    src: url('/fonts/Vazirmatn-wght.woff2') format('woff2');
+    font-family: "Vazirmatn";
+    src: url("/fonts/Vazirmatn-wght.woff2") format("woff2");
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
 }
 
 body {
+    padding: 0;
+    margin: 0;
     background:
         radial-gradient(
             circle at 80% 10%,
@@ -61,7 +61,6 @@ textarea,
 select {
     font-family: inherit;
 }
-
 
 /* ========================================
    STAR HEADER
@@ -273,7 +272,6 @@ select {
 /* Tablet and mobile */
 
 @media (max-width: 991.98px) {
-
     .star-navbar {
         min-height: 84px;
         flex-wrap: wrap;
@@ -325,7 +323,6 @@ select {
 /* Small mobile */
 
 @media (max-width: 575.98px) {
-
     .star-navbar {
         min-height: 76px;
     }
@@ -354,8 +351,6 @@ select {
     }
 }
 
-
-
 /* ========================================
    STAR HERO
 ======================================== */
@@ -364,7 +359,6 @@ select {
     --star-cream: #f7eee5;
     --star-brown: #713b1d;
     --star-dark: #382012;
-
 
     position: relative;
     min-height: 610px;
@@ -456,7 +450,9 @@ select {
     font-size: 1rem;
     font-weight: 700;
     text-decoration: none;
-    transition: background .25s ease, transform .25s ease;
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
 }
 
 .star-hero__button:hover {
@@ -490,7 +486,6 @@ select {
 .star-hero__indicators span.is-active {
     background: var(--star-brown);
 }
-
 
 /* Header size enhancement */
 
@@ -560,6 +555,16 @@ select {
     }
 }
 
+/* Keep the compact header values on small phones. */
+@media (max-width: 575.98px) {
+    .star-navbar {
+        min-height: 76px;
+    }
+
+    .brand-text strong {
+        font-size: 23px;
+    }
+}
 
 /* ========================================
    STAR BENEFITS
@@ -588,7 +593,7 @@ select {
     gap: 12px;
     padding: 8px 14px;
     color: #422817;
-    font-size: .95rem;
+    font-size: 0.95rem;
     font-weight: 600;
     text-align: center;
 }
@@ -615,9 +620,9 @@ select {
     .star-hero__overlay {
         background: linear-gradient(
             270deg,
-            rgba(247, 238, 229, .96) 0%,
-            rgba(247, 238, 229, .86) 48%,
-            rgba(247, 238, 229, .22) 100%
+            rgba(247, 238, 229, 0.96) 0%,
+            rgba(247, 238, 229, 0.86) 48%,
+            rgba(247, 238, 229, 0.22) 100%
         );
     }
 
@@ -653,9 +658,9 @@ select {
     .star-hero__overlay {
         background: linear-gradient(
             0deg,
-            rgba(247, 238, 229, .98) 0%,
-            rgba(247, 238, 229, .94) 43%,
-            rgba(247, 238, 229, .28) 100%
+            rgba(247, 238, 229, 0.98) 0%,
+            rgba(247, 238, 229, 0.94) 43%,
+            rgba(247, 238, 229, 0.28) 100%
         );
     }
 
@@ -670,7 +675,7 @@ select {
 
     .star-hero__eyebrow {
         margin-bottom: 14px;
-        font-size: .9rem;
+        font-size: 0.9rem;
     }
 
     .star-hero__title {
@@ -680,13 +685,13 @@ select {
 
     .star-hero__description {
         margin-bottom: 22px;
-        font-size: .95rem;
+        font-size: 0.95rem;
     }
 
     .star-hero__button {
         min-height: 52px;
         width: 100%;
-        font-size: .95rem;
+        font-size: 0.95rem;
     }
 
     .star-hero__indicators {
@@ -707,7 +712,7 @@ select {
         justify-content: flex-start;
         gap: 8px;
         padding: 8px 4px;
-        font-size: .78rem;
+        font-size: 0.78rem;
         text-align: right;
     }
 
@@ -730,8 +735,6 @@ select {
 }
 
 .section-heading {
-
-
     gap: 30px;
 
     margin-bottom: 40px;
@@ -779,7 +782,6 @@ select {
     transform: translateX(4px);
 }
 
-
 /* Category Card */
 
 .category-card {
@@ -791,16 +793,12 @@ select {
     border-radius: 18px;
 
     color: #493326;
+    overflow: hidden;
 
-    background: linear-gradient(
-        145deg,
-        #fffdf9 0%,
-        #f5ede4 50%,
-        #eee2d5 100%
-    );
+    background: linear-gradient(145deg, #fffdf9 0%, #f5ede4 50%, #eee2d5 100%);
 
     box-shadow:
-        0 18px 45px rgba(91, 63, 42, 0.10),
+        0 18px 45px rgba(91, 63, 42, 0.1),
         inset 0 1px 0 rgba(255, 255, 255, 0.8);
 
     transition:
@@ -845,6 +843,7 @@ select {
 }
 
 .category-arrow {
+    position: absolute;
     right: 24px;
     bottom: 24px;
 
@@ -873,6 +872,8 @@ select {
 /* Warm Shine */
 
 .category-shine {
+    position: absolute;
+    pointer-events: none;
     width: 180%;
     height: 120%;
 
@@ -893,13 +894,13 @@ select {
 .category-card:hover .category-shine {
     left: 80%;
 }
+.category-content {
 
-
+}
 
 /* Mobile */
 
 @media (max-width: 767.98px) {
-
     .categories-section {
         padding: 80px 0;
     }
@@ -912,7 +913,6 @@ select {
     .category-card {
         min-height: 240px;
     }
-
 }
 /* ========================================
    FEATURED PRODUCTS
@@ -924,23 +924,16 @@ select {
 }
 
 .product-card {
-
-
-
-
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+    border: 1px solid #e8ddd1;
     border-radius: 18px;
 
-    background:
-        linear-gradient(
-            145deg,
-            #191c20 0%,
-            #131518 100%
-        );
+    background: linear-gradient(145deg, #fffdf9 0%, #f7f1e9 100%);
+    color: #493326;
 
     box-shadow:
-        0 18px 45px rgba(0, 0, 0, 0.28),
-        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        0 18px 45px rgba(91, 63, 42, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
 
     transition:
         transform 0.4s ease,
@@ -951,13 +944,15 @@ select {
 .product-card:hover {
     transform: translateY(-8px);
 
-    border-color: rgba(255, 255, 255, 0.16);
+    border-color: #c9ad94;
 
-    box-shadow:
-        0 28px 60px rgba(0, 0, 0, 0.42);
+    box-shadow: 0 28px 60px rgba(91, 63, 42, 0.16);
 }
+.category-content{}
 
 .product-image-wrap {
+    position: relative;
+    overflow: hidden;
     aspect-ratio: 1 / 1;
 }
 
@@ -967,8 +962,6 @@ select {
 
     object-fit: cover;
 
-    filter: grayscale(15%) contrast(1.05);
-
     transition: transform 0.6s ease;
 }
 
@@ -977,8 +970,7 @@ select {
 }
 
 .product-badge {
-
-
+    position: absolute;
     top: 14px;
     left: 14px;
 
@@ -986,9 +978,9 @@ select {
 
     border-radius: 20px;
 
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 253, 249, 0.94);
 
-    color: #111315;
+    color: #493326;
 
     font-size: 0.68rem;
     font-weight: 700;
@@ -997,8 +989,7 @@ select {
 }
 
 .product-quick-add {
-
-
+    position: absolute;
     right: 14px;
     bottom: 14px;
     left: 14px;
@@ -1008,9 +999,9 @@ select {
     border: none;
     border-radius: 8px;
 
-    color: #f1f1f1;
+    color: #fffaf5;
 
-    background: rgba(13, 15, 17, 0.7);
+    background: rgba(113, 59, 29, 0.88);
 
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -1033,7 +1024,14 @@ select {
 }
 
 .product-quick-add:hover {
-    background: rgba(13, 15, 17, 0.92);
+    background: rgba(84, 42, 19, 0.96);
+}
+
+@media (hover: none) {
+    .product-quick-add {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .product-info {
@@ -1045,7 +1043,7 @@ select {
 
     margin-bottom: 6px;
 
-    color: #c0b2a5;
+    color: #927965;
 
     font-size: 0.7rem;
     font-weight: 700;
@@ -1058,7 +1056,7 @@ select {
 .product-name {
     margin-bottom: 12px;
 
-    color: #f1f1f1;
+    color: #493326;
 
     font-size: 1.05rem;
     font-weight: 600;
@@ -1069,220 +1067,149 @@ select {
 }
 
 .product-price {
-    color: #f1f1f1;
+    color: #713b1d;
 
     font-size: 1.1rem;
     font-weight: 700;
 }
 
 .product-old-price {
-    color: #b5a69a;
+    color: #927f70;
 
     font-size: 0.9rem;
 
     text-decoration: line-through;
 }
 
-
 /* Mobile */
 
 @media (max-width: 767.98px) {
-
     .featured-section {
         padding: 80px 0;
     }
-
 }
+
 /* ========================================
-   FOOTER
+   FOOTER - STAR LUXURY
 ======================================== */
 
 .site-footer {
     position: relative;
-
-    padding: 90px 0 30px;
-
-    border-top: 1px solid var(--border);
-
-    background: #0a0c0d;
+    padding: 75px 0 25px;
+    border-top: 1px solid #e8dfd4;
+    background: #f7f3ed;
+    color: #49382e;
 }
 
-
-
 .footer-logo {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-
-    margin-bottom: 18px;
-
-    color: var(--text-main);
+    gap: 12px;
+    margin-bottom: 20px;
+    color: #49382e;
     text-decoration: none;
+}
+
+.footer-logo:hover {
+    color: #795b46;
+    text-decoration: none;
+}
+
+.footer-logo .brand-mark {
+    color: #a47b5b;
+}
+
+.footer-logo .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.footer-logo .brand-text strong {
+    color: #49382e;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.footer-logo .brand-text small {
+    color: #927965;
+    font-size: 13px;
 }
 
 .footer-tagline {
-    max-width: 320px;
-
-    margin-bottom: 22px;
-
-    color: var(--text-muted);
-
-    font-size: 0.9rem;
-    line-height: 1.7;
-}
-
-
-
-.footer-social-icon {
-    width: 38px;
-    height: 38px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 1px solid var(--border);
-    border-radius: 50%;
-
-    color: var(--text-muted);
-
-    font-size: 0.7rem;
-    font-weight: 700;
-
-    text-decoration: none;
-
-    transition:
-        color 0.3s ease,
-        border-color 0.3s ease,
-        background 0.3s ease;
-}
-
-.footer-social-icon:hover {
-    color: var(--text-main);
-
-    border-color: rgba(255, 255, 255, 0.25);
-
-    background: rgba(255, 255, 255, 0.05);
+    max-width: 340px;
+    margin-bottom: 0;
+    color: #78695e;
+    font-size: 15px;
+    line-height: 2;
 }
 
 .footer-links-title {
     display: block;
-
-    margin-bottom: 18px;
-
-    color: var(--text-main);
-
-    font-size: 0.8rem;
+    margin-bottom: 20px;
+    color: #49382e;
+    font-size: 15px;
     font-weight: 700;
-
-    letter-spacing: 1px;
 }
 
 .footer-link {
     display: block;
-
+    width: fit-content;
     margin-bottom: 12px;
-
-    color: var(--text-muted);
-
-    font-size: 0.88rem;
+    color: #78695e;
+    font-size: 15px;
+    line-height: 1.9;
     text-decoration: none;
-
-    transition: color 0.3s ease;
+    transition: color 0.25s ease;
 }
 
 .footer-link:hover {
-    color: var(--text-main);
+    color: #a47b5b;
+    text-decoration: none;
 }
 
-.footer-newsletter-text {
-    margin-bottom: 16px;
-
-    color: var(--text-muted);
-
-    font-size: 0.85rem;
+.footer-contact-placeholder {
+    max-width: 280px;
+    margin: 0;
+    color: #78695e;
+    font-size: 15px;
+    line-height: 2;
 }
 
-
-
-.footer-newsletter-input {
-    flex: 1;
-
-    padding: 10px 14px;
-
-    border: 1px solid var(--border);
-    border-radius: 8px;
-
-    background: rgba(255, 255, 255, 0.03);
-
-    color: var(--text-main);
-
-    font-size: 0.85rem;
+.footer-bottom {
+    padding-top: 22px;
+    border-top: 1px solid #e8dfd4;
+    text-align: center;
 }
-
-.footer-newsletter-input::placeholder {
-    color: #5f656c;
-}
-
-.footer-newsletter-input:focus {
-    outline: none;
-
-    border-color: rgba(255, 255, 255, 0.3);
-}
-
-.footer-newsletter-btn {
-    padding: 0 18px;
-
-    border: none;
-    border-radius: 8px;
-
-    background: linear-gradient(
-        135deg,
-        #d5d9dd 0%,
-        #8e959d 45%,
-        #eef0f2 100%
-    );
-
-    color: #111315;
-
-    font-size: 0.85rem;
-    font-weight: 700;
-
-    transition: transform 0.3s ease;
-}
-
-.footer-newsletter-btn:hover {
-    transform: translateY(-2px);
-}
-
-
 
 .footer-copyright {
-    color: #6b7178;
-
-    font-size: 0.82rem;
+    color: #927f70;
+    font-size: 13px;
+    line-height: 2;
 }
-
-
-
-.footer-legal .footer-link {
-    margin-bottom: 0;
-}
-
-
-/* Responsive */
-
-
 
 @media (max-width: 575.98px) {
-
     .site-footer {
-        padding: 60px 0 24px;
+        padding: 55px 0 22px;
     }
 
+    .footer-tagline {
+        max-width: 100%;
+    }
 
+    .footer-links-title {
+        margin-bottom: 14px;
+    }
+
+    .footer-link {
+        margin-bottom: 9px;
+        font-size: 14px;
+    }
+
+    .footer-contact-placeholder {
+        font-size: 14px;
+    }
 }
-
 /* ========================================
    STAR LUXURY TYPOGRAPHY
    Header and Hero are intentionally excluded
@@ -1400,6 +1327,11 @@ select {
         font-size: 14px;
     }
 
+    .category-content {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
     .category-title {
         font-size: 19px;
     }
@@ -1420,5 +1352,86 @@ select {
     .footer-tagline,
     .footer-newsletter-text {
         font-size: 14px;
+    }
+}
+
+
+/* ========================================
+   MOTION — subtle, performant, accessible
+======================================== */
+
+@keyframes star-fade-up {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 14px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes star-soft-glow {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(155, 112, 76, 0);
+    }
+    50% {
+        box-shadow: 0 0 0 5px rgba(155, 112, 76, 0.08);
+    }
+}
+
+/* One-time entrance motion; no scroll-trigger dependency. */
+.star-hero__content {
+    animation: star-fade-up 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.star-hero__eyebrow {
+    animation: star-fade-up 600ms ease-out 80ms both;
+}
+
+.star-hero__button {
+    transition:
+        background-color 250ms ease,
+        border-color 250ms ease,
+        color 250ms ease,
+        transform 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.star-hero__button:focus-visible,
+.header-action:focus-visible,
+.star-nav .nav-link:focus-visible,
+.star-category-nav a:focus-visible,
+.section-link:focus-visible,
+.category-card:focus-visible,
+.product-quick-add:focus-visible,
+.footer-link:focus-visible {
+    outline: 3px solid rgba(155, 112, 76, 0.65);
+    outline-offset: 3px;
+}
+
+.category-card .category-arrow {
+    transition:
+        transform 250ms ease,
+        background-color 250ms ease,
+        border-color 250ms ease;
+}
+
+.product-image {
+    backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }
